@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+<body>
+    <main>
+        <form>
+            <h1>🎥 DANH SÁCH PHIM MUỐN XEM</h1> 
+            <input type="text" placeholder="Tiêu đề phim" id="name-of-movie">
+            <textarea name="description" id="description" placeholder="Lý do / Mô tả muốn xem"></textarea>
+            <div class="interact">
+                <button id="add-movie">Lưu phim</button>
+                <button id="clear-all">Xóa tất cả</button>
+                <button id="update-movie" hidden>Cập nhật</button>
+                <button id="cancel" hidden>Hủy</button>
+            </div>
+        </form>
+
+        <section>
+            <h2>Danh sách của bạn (<span id="total-movie" ></span>)</h2>
+            <div id="cart-empty">Danh sách trống </div>
+            <div class="container-card">
+                <article class="card">
+                    <div class="content">
+                        🎥
+                        <h3>Thỏ ơi</h3>
+                        <p class="description-movie">hay lắm xem đi</p>
+                        <small>20/4/2026</small>
+                    </div>
+                    <div class="btn "><button class="btn-remove-movie">x</button></div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <script src="./script.js"></script>
+</body>
+</html>

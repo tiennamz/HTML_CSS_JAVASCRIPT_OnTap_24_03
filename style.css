@@ -1,0 +1,131 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing:border-box ;
+    font-family: sans-serif;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #F4F4F4;
+    
+}
+main{
+    margin-top: 20px;
+    padding: 20px;
+    width: 700px;
+    background-color: #fff;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 5px 2px #cdc2c2;
+
+}   
+
+input{
+    display: block;
+    height: 40px;
+    width: 600px;
+    border: solid 1px #cfb5b5;
+    border-radius: 4px;
+    margin: 10px;
+    font-size: large;
+    padding-left: 5px;
+}
+textarea{
+    display: block;
+    height: 70px;
+    width: 600px;
+    border: solid 1px #cfb5b5;
+    border-radius: 4px;
+    margin: 10px;
+    font-size: large;
+    padding: 5px;
+
+}
+button{
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+}
+#add-movie{
+    width: 70%;
+    height: 30px;
+    background-color: aqua;
+    transition: 0.3s;
+}
+#update-movie{
+    width: 70%;
+    height: 30px;
+    background-color:burlywood;
+    transition: 0.3s;
+}
+#update-movie:hover{
+    color: #b10e57;
+}
+#add-movie:hover{
+    color: #b10e57;
+}
+#clear-all{
+    width: 22%;
+    height: 30px;
+    background-color:chocolate;
+    transition: 0.3s;
+}
+#cancel{
+    width: 22%;
+    height: 30px;
+    background-color:chartreuse;
+    transition: 0.3s;
+}
+#clear-all:hover{
+    background-color: rgb(215, 30, 30);
+}
+#cancel:hover{
+    background-color: rgb(215, 30, 30);
+}
+#cart-empty{
+    border: #575556 1px solid;
+    text-align: center;
+    height: 50px;
+    line-height: 50px;
+    border-radius: 4px;
+
+}
+h2{
+    margin: 10px;
+}
+.card>div {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    margin: 10px;
+    border: #cfb5b5 solid 1px;
+    border-radius: 4px;
+    box-shadow: 2px 2px #cdc2c2;
+    transition: 0.3s;
+    
+}
+.card:hover{
+    transform: translateY(-3px);
+}
+.content {
+    padding: 10px;
+    
+}
+.description-movie{
+    color: #575556;
+    margin: 5px 0;
+}
+small{
+    color: grey;
+}
+.btn-remove-movie{
+    width: 20px;
+    height: 20px;
+    line-height: 20px;
+    border: none;
+    border-radius: 50%;
+    background-color: red;
+    color: #fff;
+}
